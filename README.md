@@ -1,7 +1,7 @@
 ### Hi there, I'm Tom! 👋
 
 <h1>📖 About me</h1>
-I'm a software engineer with over 7 years of experience. I currently live in Charlotte, NC. Some of my hobbies include playing music, hiking, trying new coffee shops, and chess.
+I'm a software engineer with over 7 years of experience. I currently live in Baxley, Ga. Some of my hobbies include playing music, hiking, trying new coffee shops, and chess.
 
 <h2>💻 Favorite tech</h2>
 <ul>
